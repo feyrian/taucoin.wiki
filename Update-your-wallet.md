@@ -4,13 +4,13 @@
 To check if you have the last version, open a terminal and type:
 ```
 taucoind --version | grep version
-``` 
-You'll see something like 
+```
+You'll see something like
 ```
 TauCoin Core Daemon version v0.1.0.0-a0f90a7
 ```
 The last part of the version (*here a0f90a7*) should be the same as the last commit in github:
-![](https://cdn.discordapp.com/attachments/491642664815689768/512272998485590028/tau_last_commit.png)
+[[https://github.com/feyrian/taucoin.wiki/blob/master/img/tau-last-commit.png]]
 
 # Updating wallet
 For this there is 2 ways:
